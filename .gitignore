@@ -1,0 +1,15 @@
+# 编译副产物
+*.exp
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.exe.manifest
+
+# Python
+__pycache__/
+*.pyc
+
+# 运行结果 / 日志
+latency_result.txt
+*.log
